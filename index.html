@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Event Driven Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Overlay -->
+<div id="overlay"></div>
+
+<!-- Sidebar -->
+<aside id="sidebar" class="sidebar">
+  <nav>
+    <a href="#hero" class="nav-link active">Home</a>
+    <a href="#about" class="nav-link">About</a>
+    <a href="#projects" class="nav-link">Projects</a>
+    <a href="#video" class="nav-link">Video</a>
+    <a href="#skills" class="nav-link">Skills</a>
+    <a href="#contact" class="nav-link">Contact</a>
+  </nav>
+</aside>
+
+<!-- Top Bar -->
+<header class="topbar">
+  <button id="menuBtn" class="hamburger">☰</button>
+  <button id="themeToggle">🌙</button>
+</header>
+
+<!-- Hero -->
+<section id="hero" class="hero">
+  <div class="hero-content">
+    <h1 class="parallax">John Doe</h1>
+    <p>Frontend Developer</p>
+  </div>
+</section>
+
+<section id="about" class="section reveal">
+  <h2>About</h2>
+  <p>I build modern interactive web experiences.</p>
+</section>
+
+<section id="projects" class="section reveal">
+  <h2>Projects</h2>
+  <div class="project-card">Project One</div>
+  <div class="project-card">Project Two</div>
+</section>
+
+<section id="video" class="section reveal">
+  <h2>Featured Project Video</h2>
+  <div class="video-container">
+    <video id="featuredVideo" muted playsinline preload="metadata">
+      <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+    </video>
+  </div>
+</section>
+
+<section id="skills" class="section reveal">
+  <h2>Skills</h2>
+  <p>HTML, CSS, JavaScript</p>
+</section>
+
+<section id="contact" class="section reveal">
+  <h2>Contact</h2>
+  <p>email@example.com</p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
